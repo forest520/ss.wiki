@@ -3,8 +3,8 @@ https://github.com/forest520/ss/wiki/%E6%9C%80%E6%96%B0%E5%9C%B0%E5%9D%80
 
 # ss客户端下载地址：
 * iOS：https://itunes.apple.com/cn/app/wingy-smart-proxy-for-http/id1148026741?mt=8  (或者在app store搜索“wingy”这个App)
-* Android：http://pan.baidu.com/s/1c2MdNFU (.apk文件，需要安装)
-* Windows: http://pan.baidu.com/s/1pLpnzjt (.zip文件，解压即可使用，不需要安装)
+* Android：http://pan.baidu.com/s/1c2MdNFU (.apk文件，需要安装。)
+* Windows: http://pan.baidu.com/s/1pLpnzjt (.zip文件，解压即可使用，不需要安装。)
 * Mac：http://pan.baidu.com/s/1jH5wtbo (.zip文件，解压之后可以看到有个文是.dmg，安装即可)
 
 # ss配置指南：
