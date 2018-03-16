@@ -55,7 +55,7 @@ ssserver -c /etc/shadowsocks.json -d start
 ssserver -c /etc/shadowsocks.json -d start
 ```
 8. 重启ss服务的话，先关闭，后开启
-9. 进阶：通过安装锐速，对服务器加速，效果明显：
+9. 进阶：通过安装锐速，对服务器加速，对于视频和下载提速明显：
 先检测是不是能安装：
 ```
 wget -N --no-check-certificate https://raw.githubusercontent.com/91yun/code/master/vm_check.sh && bash vm_check.sh
