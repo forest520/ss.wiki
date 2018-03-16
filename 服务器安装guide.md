@@ -14,7 +14,8 @@ pip install shadowsocks
 ```
 vi /etc/shadowsocks.json
 ```
-(这个有点门槛，需要懂点vi命令的操作)：编辑的话按i，编辑完成后按ESC，然后:wq保存退出
+(这个有点门槛，需要懂点vi命令的操作，vi是命令行的文本文件编辑器)：编辑的话按i，编辑完成后按ESC，然后:wq保存退出
+更详细的vi帮助：https://jingyan.baidu.com/article/46650658c9ff6cf549e5f839.html
 配置文件的内容是这样的，其中my_server_ip改成真实的ip地址：
 ```
 {
