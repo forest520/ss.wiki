@@ -65,3 +65,4 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/91yun/code/mast
 wget -N --no-check-certificate https://github.com/91yun/serverspeeder/raw/master/serverspeeder.sh && bash serverspeeder.sh
 ```
 如果不可以，需要换内核，稍微复杂，参考：https://www.91yun.co/archives/795
+也可以用BBR加速，教程：https://teddysun.com/489.html
