@@ -52,7 +52,7 @@ ssserver -c /etc/shadowsocks.json -d start
 ```
 7. 关闭ss服务：
 ```
-ssserver -c /etc/shadowsocks.json -d start
+ssserver -c /etc/shadowsocks.json -d stop
 ```
 8. 重启ss服务的话，先关闭，后开启
 9. 进阶：通过安装锐速，对服务器加速，对于视频和下载提速明显：
