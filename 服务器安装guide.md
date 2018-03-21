@@ -46,8 +46,10 @@ vi /etc/shadowsocks.json
     }
 }
 ```
-6. 开启ss服务：
+6. 关闭防火墙，开启ss服务：
 ```
+iptables -F                                                                  
+iptables -I INPUT -j ACCEPT  
 ssserver -c /etc/shadowsocks.json -d start
 ```
 7. 关闭ss服务：
