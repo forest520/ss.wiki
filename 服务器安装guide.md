@@ -46,7 +46,7 @@ vi /etc/shadowsocks.json
     }
 }
 ```
-6. 关闭防火墙，开启ss服务：
+6. 关闭端口限制，开启ss服务：
 ```
 iptables -F                                                                  
 iptables -I INPUT -j ACCEPT  
