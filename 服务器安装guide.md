@@ -16,10 +16,10 @@ vi /etc/shadowsocks.json
 ```
 (这个有点门槛，需要懂点vi命令的操作，vi是命令行的文本文件编辑器)：编辑的话按i，编辑完成后按ESC，然后:wq保存退出
 更详细的vi帮助：https://jingyan.baidu.com/article/46650658c9ff6cf549e5f839.html
-配置文件的内容是这样的，其中my_server_ip改成真实的ip地址：
+配置文件的内容是这样的：
 ```
 {
-    "server":"my_server_ip",
+    "server":"::",
     "server_port":443,
     "local_address": "127.0.0.1",
     "local_port":1080,
@@ -32,7 +32,7 @@ vi /etc/shadowsocks.json
 如果需要多帐号，配置文件是这样的，每个端口对应一个不同的密码，端口号最好大一些（下面的例子，有443，444，445三个端口，密码也不一样）：
 ```
 {
-    "server":"my_server_ip",
+    "server":"::",
     "local_address": "127.0.0.1",
     "local_port":1080,
     "timeout":300,
