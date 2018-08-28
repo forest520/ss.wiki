@@ -64,6 +64,12 @@ rpm -Uvh http://www.elrepo.org/elrepo-release-7.0-3.el7.elrepo.noarch.rpm
 yum --enablerepo=elrepo-kernel install kernel-ml
 grub2-set-default 0
 ```
-重启服务器：reboot now
+重启服务器：
+```
+reboot now
+```
+重启后输入：
+```
 uname -r
+```
 如果是4.9以上版本，就OK了。
