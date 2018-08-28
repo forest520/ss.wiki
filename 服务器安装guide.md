@@ -1,5 +1,5 @@
 1. 访问地址：https://www.vultr.com/?ref=7057891 (我的推广链接)，create account注册一个账号，支持支付宝
-2. 登陆https://my.vultr.com/ ，Servers里面，有一个+号，Location选美国Los Angeles的（或者日本、新加坡的），Server Type选默认的CentOS7 x64，Server Size选最便宜的，点击最下面的Deploy Now，然后等待5分钟左右，状态变成running，服务器就创建好了。
+2. 登陆https://my.vultr.com/ ，Servers里面，有一个+号，Location选美国Los Angeles的（或者日本、新加坡的），Server Type选CentOS7 x64，Server Size选最便宜的，点击最下面的Deploy Now，然后等待5分钟左右，状态变成running，服务器就创建好了。
 3. Running右边有。。。三个点，点进去，有个View Console，通过这个操作服务器，账号root，密码应该是创建服务器后邮件发给你的。因为给的密码太复杂记不住，可以改密码，例如给成abc，输入命令：
 ```
 passwd abc
@@ -57,7 +57,7 @@ ssserver -c /etc/shadowsocks.json -d start
 ssserver -c /etc/shadowsocks.json -d stop
 ```
 8. 重启ss服务的话，先关闭，后开启
-9. 进阶：升级linux内核，以用上TCP BBR加速，对于视频和下载提速明显：
+9. 进阶：升级linux内核，以用上TCP BBR加速，对于视频和下载提速明显。安装过程如果提示是否需要安装，输入y，回车：
 ```
 rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org
 rpm -Uvh http://www.elrepo.org/elrepo-release-7.0-3.el7.elrepo.noarch.rpm
