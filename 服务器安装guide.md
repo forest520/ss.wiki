@@ -57,14 +57,13 @@ ssserver -c /etc/shadowsocks.json -d start
 ssserver -c /etc/shadowsocks.json -d stop
 ```
 8. 重启ss服务的话，先关闭，后开启
-9. 进阶：通过安装锐速，对服务器加速，对于视频和下载提速明显：
-先检测是不是能安装：
+9. 进阶：升级linux内核，以用上TCP BBR加速，对于视频和下载提速明显：
 ```
-wget -N --no-check-certificate https://raw.githubusercontent.com/91yun/code/master/vm_check.sh && bash vm_check.sh
+rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org
+rpm -Uvh http://www.elrepo.org/elrepo-release-7.0-3.el7.elrepo.noarch.rpm
+yum --enablerepo=elrepo-kernel install kernel-ml
+grub2-set-default 0
 ```
-如果可以，安装的命令：
-```
-wget -N --no-check-certificate https://github.com/91yun/serverspeeder/raw/master/serverspeeder.sh && bash serverspeeder.sh
-```
-如果不可以，需要换内核，稍微复杂，参考：https://www.91yun.co/archives/795
-也可以用BBR加速，教程：https://teddysun.com/489.html
+重启服务器：reboot now
+uname -r
+如果是4.9以上版本，就OK了。
