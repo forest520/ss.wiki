@@ -26,7 +26,7 @@ vi /etc/shadowsocks.json
     "password":"passwd1",
     "timeout":300,
     "method":"aes-256-cfb",
-    "fast_open": false
+    "fast_open": true
 }
 ```
 如果需要多帐号，配置文件是这样的，每个端口对应一个不同的密码，端口号最好大一些（下面的例子，有443，444，445三个端口，密码也不一样）：
@@ -37,7 +37,7 @@ vi /etc/shadowsocks.json
     "local_port":1080,
     "timeout":300,
     "method":"aes-256-cfb",
-    "fast_open": false,
+    "fast_open": true,
     "port_password":
     {
       "443":"passwd1",
