@@ -5,7 +5,7 @@
 passwd abc
 ```
 4. 接下来就是安装SS服务器，输入两行命令，每1行要按回车：
-```
+
 CentOS：
 ```
 yum install python-setuptools && easy_install pip
