@@ -13,6 +13,7 @@ pip install shadowsocks
 ```
 Ubuntu：
 ```
+apt-get update
 apt-get install python-pip
 apt install libsodium-dev
 pip install setuptools
