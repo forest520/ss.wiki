@@ -83,6 +83,7 @@ reboot now
 uname -r
 ```
 如果是4.9以上版本，就OK了。
+
 10. 进阶（Ubuntu）：升级锐速：
 ```
 wget xiaofd.github.io/ruisu.sh && bash ruisu.sh
