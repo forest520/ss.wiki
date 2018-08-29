@@ -1,14 +1,23 @@
 1. 访问地址：https://www.vultr.com/?ref=7057891 (我的推广链接)，create account注册一个账号，支持支付宝
-2. 登陆https://my.vultr.com/ ，Servers里面，有一个+号，Location选美国Los Angeles的（或者日本、新加坡的），Server Type选CentOS7 x64，Server Size选最便宜的，点击最下面的Deploy Now，然后等待5分钟左右，状态变成running，服务器就创建好了。
+2. 登陆https://my.vultr.com/ ，Servers里面，有一个+号，Location选美国Los Angeles的（或者日本、新加坡的），Server Type选CentOS7 x64或者Ubuntu16，Server Size选最便宜的，点击最下面的Deploy Now，然后等待5分钟左右，状态变成running，服务器就创建好了。
 3. Running右边有。。。三个点，点进去，有个View Console，通过这个操作服务器，账号root，密码应该是创建服务器后邮件发给你的。因为给的密码太复杂记不住，可以改密码，例如给成abc，输入命令：
 ```
 passwd abc
 ```
 4. 接下来就是安装SS服务器，输入两行命令，每1行要按回车：
+CentOS：
 ```
 yum install python-setuptools && easy_install pip
 pip install shadowsocks
 ```
+Ubuntu：
+```
+apt-get install python-pip
+apt install libsodium-dev
+pip install setuptools
+pip install shadowsocks
+```
+
 5. 编辑一个配置文件/etc/shadowsocks.json
 编辑文件的命令
 ```
@@ -26,7 +35,7 @@ vi /etc/shadowsocks.json
     "password":"passwd1",
     "timeout":300,
     "method":"aes-256-cfb",
-    "fast_open": true
+    "fast_open": false
 }
 ```
 如果需要多帐号，配置文件是这样的，每个端口对应一个不同的密码，端口号最好大一些（下面的例子，有443，444，445三个端口，密码也不一样）：
@@ -37,7 +46,7 @@ vi /etc/shadowsocks.json
     "local_port":1080,
     "timeout":300,
     "method":"aes-256-cfb",
-    "fast_open": true,
+    "fast_open": false,
     "port_password":
     {
       "443":"passwd1",
@@ -57,7 +66,7 @@ ssserver -c /etc/shadowsocks.json -d start
 ssserver -c /etc/shadowsocks.json -d stop
 ```
 8. 重启ss服务的话，先关闭，后开启
-9. 进阶：升级linux内核，以用上TCP BBR加速，对于视频和下载提速明显。安装过程如果提示是否需要安装，输入y，回车：
+9. 进阶（CentOS）：升级linux内核，以用上TCP BBR加速，对于视频和下载提速明显。安装过程如果提示是否需要安装，输入y，回车：
 ```
 rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org
 rpm -Uvh http://www.elrepo.org/elrepo-release-7.0-3.el7.elrepo.noarch.rpm
@@ -73,3 +82,12 @@ reboot now
 uname -r
 ```
 如果是4.9以上版本，就OK了。
+10. 进阶（Ubuntu）：升级锐速：
+```
+wget xiaofd.github.io/ruisu.sh && bash ruisu.sh
+```
+自动重启后输入：
+```
+ps aux | grep appex
+```
+检查是否已运行
