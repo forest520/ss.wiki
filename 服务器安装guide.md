@@ -67,7 +67,7 @@ ssserver -c /etc/shadowsocks.json -d start
 ```
 ssserver -c /etc/shadowsocks.json -d stop
 ```
-8. 重启ss服务的话，先关闭，后开启
+8. 重启ss服务的话，先关闭，后开启。如果需要开机自动启动ss服务，将启动脚本添加到/etc/rc.local文件（Ubuntu）
 9. 进阶（CentOS）：升级linux内核，以用上TCP BBR加速，对于视频和下载提速明显。安装过程如果提示是否需要安装，输入y，回车：
 ```
 rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org
