@@ -94,3 +94,6 @@ wget xiaofd.github.io/ruisu.sh && bash ruisu.sh
 ps aux | grep appex
 ```
 检查是否已运行
+
+11. 进阶：找速度更快的服务器。首先用http://ping.chinaz.com测速，如果太多超时的区域，则：
+1）保留IP地址；2）删除服务器；3）使用保留的IP地址，新建一个服务器，重新测速直到速度OK。
