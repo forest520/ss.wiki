@@ -1,4 +1,4 @@
-1. 访问地址：https://www.vultr.com/?ref=7057891 (我的推广链接)，create account注册一个账号，支持支付宝
+1. 访问地址：https://www.vultr.com/?ref=7695840 (我的推广链接)，create account注册一个账号，支持支付宝
 2. 登陆https://my.vultr.com/ ，Servers里面，有一个+号，Location选美国Los Angeles的（或者日本、新加坡的），Server Type选CentOS7 x64或者Ubuntu16，Server Size选最便宜的，点击最下面的Deploy Now，然后等待5分钟左右，状态变成running，服务器就创建好了。
 3. Running右边有。。。三个点，点进去，有个View Console，通过这个操作服务器，账号root，密码应该是创建服务器后邮件发给你的。因为给的密码太复杂记不住，可以改密码，例如给成abc，输入命令：
 ```
