@@ -14,10 +14,10 @@ pip install shadowsocks
 Ubuntu：
 ```
 apt-get update
-apt-get install python-pip
-apt install libsodium-dev
-pip install setuptools
-pip install shadowsocks
+apt-get -y install python-pip
+apt -y install libsodium-dev
+pip -y install setuptools
+pip -y install shadowsocks
 ```
 
 5. 编辑一个配置文件/etc/shadowsocks.json
