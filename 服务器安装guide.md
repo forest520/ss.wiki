@@ -16,8 +16,8 @@ Ubuntu：
 apt-get update
 apt-get -y install python-pip
 apt -y install libsodium-dev
-pip -y install setuptools
-pip -y install shadowsocks
+pip install setuptools
+pip install shadowsocks
 ```
 
 5. 编辑一个配置文件/etc/shadowsocks.json
@@ -34,7 +34,7 @@ vi /etc/shadowsocks.json
     "server_port":443,
     "local_address": "127.0.0.1",
     "local_port":1080,
-    "password":"passwd1",
+    "password":"passwd",
     "timeout":300,
     "method":"aes-256-cfb",
     "fast_open": false
