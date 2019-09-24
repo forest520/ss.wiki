@@ -1,5 +1,5 @@
 1. 访问地址：https://www.vultr.com/?ref=7792934-4F (我的推广链接)，create account注册一个账号，收到邮件点击确认链接，支持微信支付宝，充值10美元
-2. 登陆https://my.vultr.com/ ，Servers里面，有一个+号，Location选美国Los Angeles的（或者日本、新加坡的），Server Type选CentOS7 x64或者Ubuntu16（推荐），Server Size选最便宜的，点击最下面的Deploy Now，然后等待5分钟左右，状态变成running，服务器就创建好了。
+2. 登陆https://my.vultr.com/ ，Servers里面，有一个+号，Location选美国Los Angeles的（或者日本、新加坡的），Server Type选CentOS7 x64或者Ubuntu16（推荐），Server Size选最便宜的，点击最下面的Deploy Now，然后等待5分钟左右，状态变成running，服务器就创建好了。然后用http://ping.chinaz.com 进行测速，如果IP无法访问或者太慢（平均大于300ms），就destroy，新建一个。
 3. Running右边有。。。三个点，点进去，有个View Console，通过这个操作服务器，账号root，密码应该是创建服务器后邮件发给你的。因为给的密码太复杂记不住，可以改密码，例如给成abc，输入命令：
 ```
 passwd abc
@@ -57,6 +57,7 @@ vi /etc/shadowsocks.json
     }
 }
 ```
+即使个人使用，也建议使用多端口的方式，每个端口相同密码，因为如果IP不封，端口被封，其它端口还可以用。
 6. 关闭端口限制，开启ss服务：
 ```
 iptables -F                                                                  
