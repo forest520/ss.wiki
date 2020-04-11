@@ -100,3 +100,8 @@ ps aux | grep appex
 11. 进阶：找速度更快的服务器。首先用http://ping.chinaz.com 测速，如果太多超时的区域，则：
 1）保留IP地址；2）删除服务器；3）使用保留的IP地址，新建一个服务器，重新测速直到速度OK。
 12. 如果在AWS购买的服务器，还需要这样额外几个动作：通过web界面连到console，修改root密码，允许root登录和密码登录；在服务器的联网界面里，设置静态IP；并且防火墙允许所有TCP+UDP连接
+13. SSR一键脚本: 
+```
+wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/doubi/master/ssr.sh && chmod +x ssr.sh && bash ssr.sh
+```
+
